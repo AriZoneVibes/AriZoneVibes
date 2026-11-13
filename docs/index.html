@@ -1,432 +1,632 @@
-<!DOCTYPE html>
-<html class="scroll-smooth" lang="en">
-
-<!-- #region Header-->
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AriZone</title>
-    <!-- Primary Meta Tags -->
-    <title>Ari-Zone - Artist and Maker</title>
-    <meta name="title" content="Ari-Zone - Artist and Maker">
-    <meta name="description"
-        content="Techie girl who works on electronics maker projects including microcontrollers, single board computers, and IoT. Also as an artist making illustrations and comics. Focusing on open source projects to be used in indie labs and combining art and technology.">
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ari-zone.com/">
-    <meta property="og:title" content="Ari-Zone - Artist and Maker">
-    <meta property="og:description"
-        content="Techie girl who works on electronics maker projects including microcontrollers, single board computers, and IoT. Also as an artist making illustrations and comics. Focusing on open source projects to be used in indie labs and combining art and technology.">
-    <meta property="og:image"
-        content="img/meta.png">
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://ari-zone.com/">
-    <meta property="twitter:title" content="Ari-Zone - Artist and Maker">
-    <meta property="twitter:description"
-        content="Techie girl who works on electronics maker projects including microcontrollers, single board computers, and IoT. Also as an artist making illustrations and comics. Focusing on open source projects to be used in indie labs and combining art and technology.">
-    <meta property="twitter:image"
-        content="img/meta.png">
-
-
-    <link href="output.css" rel="stylesheet">
-    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
-    </style>
-</head>
-<!-- endregion  -->
-
-<body class="font-monts bg-gray-800 text-white">
-    <!-- Banner Change Visibility if Announcement is Needed -->
-    <!-- #region Banner  -->
-    <div id="banner" class="bg-pink-600">
-        <div class="max-w-7xl mx-auto py-3 px-3 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between flex-wrap">
-                <div class="w-0 flex-1 flex items-center">
-                    <span class="flex p-2 rounded-sm bg-pink-700">
-                        <!-- #region Heroicon name: outline/speakerphone -->
-                        <svg class="h-6 w-6 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
-                            stroke="currentColor" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
-                        </svg>
-                        <!-- endregion -->
-                    </span>
-                    <p class="text-3xl ml-3 font-medium text-white">
-                        <span class="lg:hidden"> Merch Store is now Open! </span>
-                        <span class="hidden lg:inline"> Big news! I'm excited to announce my merch store. </span>
-                    </p>
-                </div>
-                <div class="order-3 mt-2 flex-shrink-0 w-full sm:order-2 sm:mt-0 sm:w-auto">
-                    <a href="https://shop.ari-zone.com"
-                        class="flex items-center justify-center px-4 py-2 border border-transparent rounded-sm skew-x-6 text-xl font-medium text-pink-600 bg-pink-100 hover:bg-pink-50 hover:underline focus:outline-none focus:ring-2 focus:ring-pink-200">
-                        shop.ari-zone.com </a>
-                </div>
-                <div class="order-2 flex-shrink-0 sm:order-3 sm:ml-3">
-                    <button type="button" onclick="hideBanner()"
-                        class="-mr-1 flex p-2 rounded-sm hover:bg-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-700 sm:-mr-2">
-                        <span class="sr-only">Dismiss</span>
-                        <!-- #region Heroicon name: outline/x -->
-                        <svg class="h-6 w-6 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
-                            stroke="currentColor" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M6 18L18 6M6 6l12 12" />
-                        </svg>
-                        <!-- endregion -->
-                    </button>
-                </div>
-            </div>
-        </div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ari — Digital Artist & Maker</title>
+    <meta
+      name="description"
+      content="Furry art, little comics and cozy witchy things by Ari (AriZoneVibes). Commissions open!"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/img/favicon-32.png"
+    />
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@600;800&family=Quicksand:wght@600;700&family=Space+Mono:wght@700&display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-full focus:bg-mint focus:px-4 focus:py-2"
+      >Skip to content</a
+    >
+    <div
+      class="border-b-[3px] border-ink bg-rose px-4 py-2.5 text-center font-bold text-ink"
+    >
+      Big news! Ari’s Little Tea Shop is open —
+      <a
+        href="https://shop.ari-zone.com"
+        class="border-b-[3px] border-dashed border-ink"
+        >shop.ari-zone.com</a
+      >
+      · 10% off with code <b>PINKTEA</b>
     </div>
-    <!-- endregion -->
-    <div class="container">
-        <section id="hero" class="xl:flex xl:my-36 xl:h-5/6 xl:items-center">
-            <div id="left" class="mx-2 lg:w-1/3">
-                <img class="rounded-full my-10 h-56 xl:mx-auto"
-                 src="img/avi.jpg" alt="Profile Picture">
-            </div>
-            <div id="right" class="mx-2">
-                <!-- About -->
-                <h1 class="text-4xl lg:text-5xl font-semibold leading-snug xl:leading-normal tracking-wide">
-                    I'm Ari! Formerly known as TyphoonTeaser. <br>
-                    Digital Artist and Maker. 
-                </h1>
-                <!-- #region links -->
-                <ul class="list-none flex flex-row my-3 md:my-6 lg:my-4">
-                    <li class="w-10 md:w-14 lg:w-8 m-auto lg:mx-3 ml-0 lg:ml-0"><a href="https://twitter.com/AriZoneVibes" class="fill-pink-600 hover:fill-pink-800 transition">
-                            <!-- #region Twitter-->
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>Twitter</title>
-                                <path
-                                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
-                            </svg>
-                            <!-- endregion -->
-                        </a>
-                    </li>
-                    <li class="w-10 md:w-14 lg:w-8 m-auto lg:mx-3"><a href="https://t.me/AriZoneVibes" class="fill-pink-600 hover:fill-pink-800 transition">
-                            <!-- #region Telegram-->
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>Telegram</title>
-                                <path
-                                    d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
-                            </svg>
-                            <!-- endregion -->
-                        </a>
-                    </li>
-                    <li class="w-10 md:w-14 lg:w-8 m-auto lg:mx-3"><a href="https://www.twitch.tv/arizonevibes" class="fill-pink-600 hover:fill-pink-800 transition">
-                            <!-- #region Twitch -->
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>Twitch</title>
-                                <path
-                                    d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z" />
-                            </svg>
-                            <!-- endregion -->
-                        </a>
-                    </li>
-                    <li class="w-10 md:w-14 lg:w-8 m-auto lg:mx-3"><a href="https://www.deviantart.com/typhoonteaser" class="fill-pink-600 hover:fill-pink-800 transition">
-                            <!-- #region Devianart-->
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>DeviantArt</title>
-                                <path
-                                    d="M19.207 4.794l.23-.43V0H15.07l-.436.44-2.058 3.925-.646.436H4.58v5.993h4.04l.36.436-4.175 7.98-.24.43V24H8.93l.436-.44 2.07-3.925.644-.436h7.35v-5.993h-4.05l-.36-.438 4.186-7.977z" />
-                            </svg>
-                            <!-- endregion -->
-                        </a>
-                    </li>
-                    <li class="w-10 md:w-14 lg:w-8 m-auto lg:mx-3"><a href="https://hackaday.io/AriZone" class="fill-pink-600 hover:fill-pink-800 transition">
-                            <!-- #region Hack-->
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>Hackaday</title>
-                                <path
-                                    d="M0 4.124c0-.204.021-.401.06-.595l1.956 1.734 2.144-2.38L2.246 1.18c.259-.072.53-.114.812-.114a3.062 3.062 0 0 1 3.058 3.037v.021c0 .152-.012.304-.033.45l2.385 2.112a6.716 6.716 0 0 0-2.013 2.54L3.982 7.037a3.038 3.038 0 0 1-.924.145A3.06 3.06 0 0 1 0 4.124zm20.942 12.694c-.306 0-.601.045-.88.129l-2.308-2.044a6.862 6.862 0 0 1-1.819 2.706l1.993 1.765a3.05 3.05 0 0 0-.044.502 3.06 3.06 0 0 0 3.935 2.929l-1.992-1.77 2.14-2.365 1.981 1.76c.034-.181.052-.364.052-.554v-.026a3.057 3.057 0 0 0-3.058-3.032zm-3.397-7.592l2.473-2.189c.292.093.601.145.924.145A3.06 3.06 0 0 0 23.94 3.53l-1.956 1.734-2.144-2.38 1.914-1.703a3.049 3.049 0 0 0-.812-.114 3.062 3.062 0 0 0-3.058 3.037v.021c0 .152.012.304.033.45l-2.385 2.112a6.716 6.716 0 0 1 2.013 2.54zm-11.3 5.677l-2.307 2.044A3.057 3.057 0 0 0 0 19.85v.026c0 .19.018.373.052.554l1.982-1.76 2.14 2.365-1.993 1.77a3.06 3.06 0 0 0 3.935-2.929 3.05 3.05 0 0 0-.044-.502l1.993-1.765a6.862 6.862 0 0 1-1.82-2.706zm8.971 2.657a1.076 1.076 0 1 1-1.961.424h-.192a1.076 1.076 0 1 1-2.127 0h-.15A1.105 1.105 0 0 1 9.7 19.23c-.604 0-1.094-.5-1.094-1.115 0-.21.057-.405.156-.572-1.493-1.142-2.474-3.051-2.474-5.213 0-3.497 2.559-6.332 5.713-6.332s5.713 2.835 5.713 6.332c0 2.173-.991 4.091-2.497 5.231zm-4.194-5.914a1.995 1.995 0 0 0-.559-.66 1.804 1.804 0 0 0-.918-.264 1.45 1.45 0 0 0-.319.036c-.405.05-.747.327-.983.647-.207.257-.368.569-.372.905-.032.278.024.556.075.828.066.322.293.584.55.774.119.095.29.226.44.116.1-.134.016-.33.107-.478a.5.5 0 0 1 .258-.326c.263-.132.527-.262.808-.355.228-.067.416-.219.61-.349.255-.197.424-.558.303-.874zm.996 2.325c-.279-.007-.63 1.237-.574 1.78.175.72.237-.505.574-.506.323.014.275 1.255.53.504.078-.5-.224-1.77-.53-1.778zm4.036-.833c.051-.272.107-.55.075-.828-.004-.336-.165-.648-.372-.905-.236-.32-.578-.596-.983-.647a1.45 1.45 0 0 0-.319-.036c-.32-.001-.644.1-.918.264-.235.171-.42.406-.559.66-.121.316.048.677.303.874.194.13.382.282.61.35.28.092.545.222.808.354a.5.5 0 0 1 .258.326c.091.147.007.344.106.478.151.11.322-.021.44-.116.258-.19.485-.452.551-.774z" />
-                            </svg>
-                            <!-- endregion -->
-                        </a>
-                    </li>
-                    <li class="w-10 md:w-14 lg:w-8 m-auto lg:mx-3"><a href="https://github.com/AriZoneVibes" class="fill-pink-600 hover:fill-pink-800 transition">
-                            <!-- #region Git -->
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>GitHub</title>
-                                <path
-                                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
-                            </svg>
-                            <!-- endregion -->
-                        </a>
-                    </li>
-                </ul>
-                <!-- endregion -->
-                <!-- Buttons -->
-                <div class="flex flex-wrap flex-col lg:flex-row text-2xl md:text-3xl lg:text-xl font-bold mt-4">
-                    <a class="btn-list lg:ml-0" href="https://shop.ari-zone.com">Store</a>
-                    <a class="btn-list" href="#gallery">Gallery</a>
-                    <a class="btn-list" href="#commissions">Commissions</a>
-                    <!-- <a class="btn-list" href="https://tapas.io/arizone">Comics</a> -->
-                    <a class="btn-list" href="https://ko-fi.com/arizone">Support Me</a>
-                </div>
-            </div>
-        </section>
-        <section id="gallery" class="mt-3">
-            <div>
-                <ul class="flex flex-col lg:flex-row flex-wrap">
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/01.png" alt=""
-                        class="img-gal"></li>
-                    <li class="lg:w-1/3"><video loop autoplay onclick="showvideo()" src="img/gallery/11.mp4" alt="" 
-                        class="img-gal object-top"></video></li>
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/02.png" alt="" 
-                        class="img-gal object-right md:object-center"></li>
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/03.png" alt="" 
-                        class="img-gal "></li>
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/04.png" alt="" 
-                        class="img-gal "></li>
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/05.png" alt="" 
-                        class="img-gal object-right md:object-center"></li>
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/06.png" alt="" 
-                        class="img-gal hidden lg:flex"></li>
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/07.png" alt="" 
-                        class="img-gal hidden lg:flex"></li>
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/08.png" alt="" 
-                        class="img-gal object-middle hidden lg:flex"></li>
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/09.png" alt="" 
-                        class="img-gal hidden lg:flex"></li>
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/10.png" alt="" 
-                        class="img-gal hidden object-top lg:flex"></li>
-                    <li class="lg:w-1/3"><img data-enlargeable src="img/gallery/12.jpg" alt="" 
-                        class="img-gal object-right hidden lg:flex"></li>
-                </u>
-            </div>
-        </section>
-        <section id="commissions" class="mt-3">
-            <div class="">
-                <div class="bg-pink-600 -skew-x-6 uppercase text-4xl font-bold w-1/3 lg:w-1/4 xl:w-1/6 p-2 mt-12">
-                    <h2 class="mx-6">Commissions</h2>
-                </div>
-                <div class="bg-pink-600 text-xl text-center font-bold m-6 p-6 lg:p-4 border-x-4">
-                    <p>Remember to read my <a class="underline hover:text-pink-300" href="https://github.com/AriZoneVibes/AriZoneVibes/blob/main/ToS.md">Terms of Service</a></p>
-                </div>
-                <div class="rounded-sm lg:w-2/3 lg:mx-auto lg:my-6">
-                    <img data-enlargeable src="img/comms/banner.png" alt="Seasonal Drawing" class="mx-auto">
-                </div>
-                <!-- #region Cards  -->
-                <ul class=" flex flex-col xl:flex-row xl:flex-wrap">
-                    <!-- #region Card 1 -->
-                    <li class="my-6 mb-12 xl:w-1/3">
-                        <img data-enlargeable src="img/comms/01.jpg" alt="sketch" class="mx-auto w-full md:w-10/12 h-72 lg:h-96 object-cover rounded-sm shadow-lg object-top">
-                        <div class="relative skew-y-3 bg-pink-600 text-2xl mx-auto p-4 w-full md:w-8/12 -mt-8 shadow-xl">
-                            <h2 class="uppercase font-bold text-4xl lg:text-3xl tracking-wide">Sketch • 
-                                <br class="sm:hidden">
-                                <span class="font-normal">$15</span>
-                            </h2>
-                            <p class="text-gray-200 py-2 pl-5">Simple or abstract background and color block.</p>
-                            <ul class="italic leading-normal">
-                                <li>+$10 for additional character</li>
-                                <li>+$5 for complex background</li>
-                                <li>+$5 for NSFW</li>
-                            </ul>
-                        </div>
-                    </li>
-                    <!-- endregion -->
-                    <!-- #region Card 2 -->
-                    <li class="my-6 mb-12 xl:w-1/3">
-                        <img data-enlargeable src="img/comms/02.jpg" alt="ink" class="mx-auto w-full md:w-10/12 h-72 lg:h-96 object-cover rounded-sm shadow-lg object-top">
-                        <div class="relative skew-y-3 bg-pink-600 text-2xl mx-auto p-4  w-full md:w-8/12 -mt-8 shadow-xl">
-                            <h2 class="uppercase font-bold text-4xl lg:text-3xl tracking-wide">Ink •
-                                <br class="sm:hidden">
-                                <span class="font-normal">$25</span>
-                            </h2>
-                            <p class="text-gray-200 py-2 pl-5">Simple or abstract background and visual effects.</p>
-                            <ul class="italic leading-normal">
-                                <li>+$12 for additional character</li>
-                                <li>+$7 for complex background</li>
-                                <li>+$5 for NSFW</li>
-                            </ul>
-                        </div>
-                    </li>
-                    <!-- endregion -->
-                    <!-- #region Card 3 -->
-                    <li class="my-6 mb-12 xl:w-1/3">
-                        <img data-enlargeable src="img/comms/03.png" alt="sketch" class="mx-auto w-full md:w-10/12 h-72 lg:h-96 object-cover rounded-sm shadow-lg">
-                        <div class="relative skew-y-3 bg-pink-600 text-2xl mx-auto p-4 w-full md:w-8/12 -mt-8 shadow-xl">
-                            <h2 class="uppercase font-bold text-4xl lg:text-3xl tracking-wide">Mono •
-                                <br class="sm:hidden">
-                                <span class="font-normal">$30</span>
-                            </h2>
-                            <p class="text-gray-200 py-2 pl-5">Monochrome colors,  simple shading and visual effects.</p>
-                            <ul class="italic leading-normal">
-                                <li>+$15 for additional character</li>
-                                <li>+$10 for complex background</li>
-                                <li>+$5 for NSFW</li>
-                            </ul>
-                        </div>
-                    </li>
-                    <!-- endregion -->
-                    <!-- #region Card 4 -->
-                    <li class="my-6 mb-12 xl:w-1/3">
-                        <img data-enlargeable src="img/comms/04.jpg" alt="sketch" class="mx-auto w-full md:w-10/12 h-72 lg:h-96 object-cover rounded-sm shadow-lg object-top">
-                        <div class="relative skew-y-3 bg-pink-600 text-2xl mx-auto p-4 w-full md:w-8/12 -mt-8 shadow-xl">
-                            <h2 class="uppercase font-bold text-4xl lg:text-3xl tracking-wide">Flat •
-                                <br class="sm:hidden">
-                                <span class="font-normal">$40</span>
-                            </h2>
-                            <p class="text-gray-200 py-2 pl-5">Simple background, full color and gradients.</p>
-                            <ul class="italic leading-normal">
-                                <li>+$20 for additional character</li>
-                                <li>+$10 for complex background</li>
-                                <li>+$10 for NSFW</li>
-                            </ul>
-                        </div>
-                    </li>
-                    <!-- endregion -->
-                    <!-- #region Card 5 -->
-                    <li class="my-6 mb-12 xl:w-1/3">
-                        <img data-enlargeable src="img/comms/05.png" alt="sketch" class="mx-auto w-full md:w-10/12 h-72 lg:h-96 object-cover rounded-sm shadow-lg object-top">
-                        <div class="relative skew-y-3 bg-pink-600 text-2xl mx-auto p-4 w-full md:w-8/12 -mt-8 shadow-xl">
-                            <h2 class="uppercase font-bold text-4xl lg:text-3xl tracking-wide">Full •
-                                <br class="sm:hidden">
-                                <span class="font-normal">$65</span>
-                            </h2>
-                            <p class="text-gray-200 py-2 pl-5">Full shading, ambient light and visual effects.</p>
-                            <ul class="italic leading-normal">
-                                <li>+$30 for additional character</li>
-                                <li>+$15 for complex background</li>
-                                <li>+$10 for NSFW</li>
-                            </ul>
-                        </div>
-                    </li>
-                    <!-- endregion -->
-                    <!-- #region Card 6 -->
-                    <li class="my-6 mb-12 xl:w-1/3">
-                        <img data-enlargeable src="img/comms/06.png" alt="IRL" class="mx-auto w-full md:w-10/12 h-72 lg:h-96 object-cover rounded-sm shadow-lg object-top">
-                        <div class="relative skew-y-3 bg-pink-600 text-2xl mx-auto p-4 w-full md:w-8/12 -mt-8 shadow-xl">
-                            <h2 class="uppercase font-bold text-4xl lg:text-3xl tracking-wide">IRL •
-                                <br class="sm:hidden">
-                                <span class="font-normal">$60</span>
-                            </h2>
-                            <p class="text-gray-200 py-2 pl-5">Drawing and life blended together.</p>
-                            <ul class="italic leading-normal">
-                                <li>+$35 for additional character</li>
-                                <li>+$15 for NSFW</li>
-                            </ul>
-                        </div>
-                    </li>
-                    <!-- endregion -->
-                </ul>
-                    <div class="my-6 mb-20">
-                        <img data-enlargeable src="img/comms/stk.png" alt="emote" class="mx-auto w-full md:w-10/12 h-72 object-contain">
-                        <div class="relative skew-y-3 bg-pink-600 text-2xl mx-auto p-4 w-full md:w-8/12 -mt-8 shadow-xl">
-                            <h2 class="uppercase font-bold text-4xl tracking-wide">Emote •
-                                <br class="sm:hidden">
-                                <span class="font-normal">$10</span>
-                            </h2>
-                            <p class="text-gray-200 py-2 pl-5">Exported in any file and size you need.</p>
-                            <ul class="italic leading-normal">
-                                <li>+$5 for additional character</li>
-                                <li>+$10 for shading</li>
-                            </ul>
-                        </div>
-                    </div>
-                <!-- endregion -->
-            </div>
-        </section>
-    </div>
-    <footer class="bg-pink-600 w-full py-3 mt-10">
-        <img src="img/banner.png" alt="Arizone Logo" class="mx-auto w-80 mb-4">
-        <div class="flex flex-row p-3 mx-2 text-xl content-around w-full">
-            <ul class="m-auto">
-                <li><a href="https://twitter.com/AriZoneVibes">Twitter</a></li>
-                <li><a href="https://www.twitch.tv/arizonevibes">Twitch</a></li>
-                <li><a href="https://t.me/AriZoneVibes">Telegram</a></li>
-                <li><a href="https://github.com/AriZoneVibes">Github</a></li>
-            </ul>
-            <hr>
-            <ul class="text-right m-auto">
-                <li><a href="https://shop.ari-zone.com/">Store</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#commissions">Commissions</a></li>
-                <li><a href="https://ko-fi.com/arizone">Support Me</a></li>
-            </ul>
+    <header class="wrap relative flex items-center justify-between py-6">
+      <a href="index.html" aria-label="Ari — home"
+        ><img
+          src="assets/img/logo-ink.webp"
+          alt="ARIZONE"
+          width="209"
+          height="42"
+          class="h-11 w-auto"
+      /></a>
+      <button
+        id="menu"
+        aria-expanded="false"
+        aria-controls="links"
+        class="chip bg-card md:hidden"
+      >
+        Menu
+      </button>
+      <nav
+        id="links"
+        class="absolute left-6 right-6 top-full z-40 hidden flex-col gap-4 rounded-[20px] border-[3px] border-ink bg-card p-6 font-heading font-semibold text-ink shadow-[6px_6px_0_#1e1e2e] md:static md:flex md:flex-row md:items-center md:gap-9 md:border-0 md:bg-transparent md:p-0 md:shadow-none"
+      >
+        <a href="gallery.html" class="hover:text-rose">Gallery</a
+        ><a href="commissions.html" class="hover:text-rose">Commissions</a
+        ><a href="comics.html" class="hover:text-rose">Comics</a
+        ><a
+          href="https://shop.ari-zone.com"
+          class="btn !px-6 !py-2.5 !text-[15px]"
+          >TEA SHOP</a
+        >
+      </nav>
+    </header>
+    <main id="main">
+      <section
+        class="wrap flex flex-col items-center gap-12 pb-20 pt-6 lg:flex-row lg:gap-14 lg:pb-24"
+      >
+        <div class="flex flex-1 flex-col items-start gap-5">
+          <span
+            class="tag -rotate-2 rounded-full border-[3px] border-ink bg-lav px-4 py-2 shadow-[4px_4px_0_#1e1e2e]"
+            >DIGITAL ARTIST &amp; MAKER</span
+          >
+          <h1
+            class="font-heading text-6xl font-extrabold leading-none text-ink md:text-[84px]"
+          >
+            Hi, I’m <span class="text-rose">Ari!</span>
+          </h1>
+          <p
+            class="max-w-[520px] text-xl font-bold leading-relaxed md:text-[22px]"
+          >
+            I draw furry art, little comics and cozy witchy things, and I make
+            the odd gadget on the side.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="commissions.html" class="btn">COMMISSION ME</a
+            ><a href="https://shop.ari-zone.com" class="btn btn-alt"
+              >VISIT THE TEA SHOP</a
+            >
+          </div>
+          <div class="mt-1 flex flex-wrap gap-3 lg:flex-nowrap">
+            <a
+              href="https://bsky.app/profile/arizonevibes.bsky.social"
+              target="_blank"
+              rel="noopener"
+              class="chip bg-blush"
+              ><svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="#1e1e2e"
+                fill-rule="evenodd"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 10.8c-1.1-2.1-4-6.1-6.8-8C2.6.9 1.6 1.3.9 1.6.1 1.9 0 3.1 0 3.8c0 .7.4 5.7.6 6.5.8 2.7 3.7 3.7 6.4 3.4-3.9.6-7.4 2-2.8 7.1 5 5.2 6.9-1.1 7.8-4.3.9 3.2 2.1 9.3 7.7 4.3 4.3-4.3 1.2-6.5-2.7-7.1 2.7.3 5.6-.6 6.4-3.4.2-.8.6-5.8.6-6.5 0-.7-.1-1.9-.9-2.2-.7-.3-1.7-.6-4.3 1.2C16 4.700 13.100 8.700 12 10.800Z"
+                /></svg
+              >Bluesky</a
+            ><a
+              href="https://x.com/AriZoneVibes"
+              target="_blank"
+              rel="noopener"
+              class="chip bg-mint"
+              ><svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="#1e1e2e"
+                fill-rule="evenodd"
+                aria-hidden="true"
+              >
+                <path
+                  d="M22 5.9c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7C8.4 8.7 5.4 7 3.4 4.5c-1.1 1.9-.5 4.2 1.3 5.4-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.6.2-1.2.2-1.8.1.5 1.6 2 2.8 3.8 2.8A8.3 8.3 0 0 1 2 18.2 11.7 11.7 0 0 0 8.3 20c7.6 0 11.8-6.3 11.8-11.8v-.5c.8-.6 1.5-1.3 2-2Z"
+                /></svg
+              >Twitter</a
+            ><a
+              href="https://www.twitch.tv/arizonevibes"
+              target="_blank"
+              rel="noopener"
+              class="chip bg-lav"
+              ><svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="#1e1e2e"
+                fill-rule="evenodd"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 2 2.5 6v14h5v3h3l3-3h4l5-5V2H4Zm16 11-3 3h-5l-3 3v-3H6V4h14v9Zm-4-6h-2v5h2V7Zm-5 0H9v5h2V7Z"
+                /></svg
+              >Twitch</a
+            ><a
+              href="https://ko-fi.com/arizone"
+              target="_blank"
+              rel="noopener"
+              class="chip bg-coral"
+              ><svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="#1e1e2e"
+                fill-rule="evenodd"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 8h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8Zm14 1.5h1.500a2.500 2.500 0 0 1 0 5H17v-1.500h1.500a1 1 0 0 0 0-2H17Z"
+                /></svg
+              >Ko-fi</a
+            >
+          </div>
         </div>
-        <p class="text-center italic text-lg m-2">AriZone 2022</p>
-        <div id="uwu" onclick="owo()" class="mx-auto text-center">
+        <div class="relative aspect-square w-full max-w-[480px] shrink-0">
+          <img
+            src="assets/img/hero.webp"
+            width="760"
+            height="760"
+            alt="Ari’s art: a fox character with flowers"
+            class="pic absolute left-0 top-[4%] h-[79%] w-[62%] -rotate-[5deg] !shadow-[10px_10px_0_#cba6f7]"
+          />
+          <img
+            src="assets/img/hero-car.webp"
+            width="760"
+            height="492"
+            alt="A character sitting on a neon-lit car"
+            class="pic absolute left-[38%] top-[60%] h-[39%] w-[60%] rotate-[4deg] !shadow-[10px_10px_0_#1e1e2e]"
+          />
+          <img
+            src="assets/img/avatar.webp"
+            width="420"
+            height="338"
+            alt="Ari’s avatar"
+            class="pic absolute left-[50%] top-[26%] aspect-square w-[36%] rotate-[8deg] !rounded-full object-[30%_20%]"
+          />
+        </div>
+      </section>
+      <section id="gallery" class="wrap pb-20">
+        <div class="mb-8 flex items-end justify-between">
+          <h2 class="h2">Latest art</h2>
+          <a href="gallery.html" class="btn btn-alt !px-6 !py-2.5 !text-[15px]"
+            >FULL GALLERY</a
+          >
+        </div>
+        <ul class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <li>
+            <button
+              data-lb
+              data-full="assets/img/gallery/g00-1800.webp"
+              class="block w-full"
+            >
+              <img
+                src="assets/img/gallery/g00-640.webp"
+                width="640"
+                height="640"
+                loading="lazy"
+                alt="Artwork by Ari"
+                class="pic aspect-[4/3] w-full transition-transform hover:-translate-y-1"
+              />
+            </button>
+          </li>
+          <li>
+            <button
+              data-lb
+              data-full="assets/img/gallery/g14-1800.webp"
+              class="block w-full"
+            >
+              <img
+                src="assets/img/gallery/g14-640.webp"
+                width="640"
+                height="414"
+                loading="lazy"
+                alt="Artwork by Ari"
+                class="pic aspect-[4/3] w-full transition-transform hover:-translate-y-1"
+              />
+            </button>
+          </li>
+          <li>
+            <button
+              data-lb
+              data-full="assets/img/gallery/g02-1800.webp"
+              class="block w-full"
+            >
+              <img
+                src="assets/img/gallery/g02-640.webp"
+                width="640"
+                height="640"
+                loading="lazy"
+                alt="Artwork by Ari"
+                class="pic aspect-[4/3] w-full transition-transform hover:-translate-y-1"
+              />
+            </button>
+          </li>
+          <li>
+            <button
+              data-lb
+              data-full="assets/img/gallery/g03-1800.webp"
+              class="block w-full"
+            >
+              <img
+                src="assets/img/gallery/g03-640.webp"
+                width="640"
+                height="369"
+                loading="lazy"
+                alt="Artwork by Ari"
+                class="pic aspect-[4/3] w-full transition-transform hover:-translate-y-1"
+              />
+            </button>
+          </li>
+          <li>
+            <button
+              data-lb
+              data-full="assets/img/gallery/g05-1800.webp"
+              class="block w-full"
+            >
+              <img
+                src="assets/img/gallery/g05-640.webp"
+                width="640"
+                height="640"
+                loading="lazy"
+                alt="Artwork by Ari"
+                class="pic aspect-[4/3] w-full transition-transform hover:-translate-y-1"
+              />
+            </button>
+          </li>
+          <li>
+            <button
+              data-lb
+              data-video="assets/img/gallery/g06.mp4"
+              class="block w-full"
+              aria-label="Play video"
+            >
+              <video
+                src="assets/img/gallery/g06.mp4"
+                poster="assets/img/gallery/g06-poster.jpg"
+                muted
+                loop
+                playsinline
+                autoplay
+                preload="metadata"
+                class="pic object-top aspect-[4/3] w-full"
+              ></video>
+            </button>
+          </li>
+        </ul>
+      </section>
+      <section class="wrap pb-24" aria-label="Announcements">
+        <div
+          data-carousel
+          class="relative overflow-hidden rounded-[20px] border-[3px] border-ink shadow-[6px_6px_0_#1e1e2e]"
+        >
+          <ul
+            data-track
+            class="flex transition-transform duration-500 motion-reduce:transition-none"
+          >
+            <li class="w-full shrink-0">
+              <a href="https://shop.ari-zone.com" target="_blank" rel="noopener"
+                ><img
+                  src="assets/img/banner-welcome.webp"
+                  width="1600"
+                  height="500"
+                  alt="Opening sale: 10% off. Welcome to my tea shop! Use code PINKTEA at checkout."
+                  class="block w-full"
+              /></a>
+            </li>
+            <li class="w-full shrink-0">
+              <a href="#" target="_blank" rel="noopener"
+                ><img
+                  src="assets/img/banner-momento.webp"
+                  width="1600"
+                  height="500"
+                  alt="Momento: handmade patches. A friend’s store."
+                  class="block w-full"
+              /></a>
+            </li>
+          </ul>
+          <button
+            data-prev
+            aria-label="Previous slide"
+            class="absolute left-3 top-1/2 h-10 w-10 -translate-y-1/2 rounded-full border-[3px] border-ink bg-card font-bold text-ink"
+          >
+            ←</button
+          ><button
+            data-next
+            aria-label="Next slide"
+            class="absolute right-3 top-1/2 h-10 w-10 -translate-y-1/2 rounded-full border-[3px] border-ink bg-card font-bold text-ink"
+          >
+            →
+          </button>
+          <div class="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2">
+            <button
+              data-dot
+              aria-label="Slide 1"
+              class="h-3 w-3 rounded-full border-2 border-ink bg-card aria-[current=true]:bg-rose"
+            ></button
+            ><button
+              data-dot
+              aria-label="Slide 2"
+              class="h-3 w-3 rounded-full border-2 border-ink bg-card aria-[current=true]:bg-rose"
+            ></button>
+          </div>
+        </div>
+      </section>
+      <section class="wrap pb-24">
+        <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 class="h2">Ari’s Little Tea Shop</h2>
+            <p class="mt-2 text-lg font-bold text-ink">
+              Posters, shirts and stickers, shipped from Mexico to the US and
+              Canada.
+            </p>
+          </div>
+          <a
+            href="https://shop.ari-zone.com"
+            class="btn !px-6 !py-2.5 !text-[15px]"
+            >VISIT THE SHOP</a
+          >
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+          <a href="https://shop.ari-zone.com" class="cat bg-rose"
+            ><span class="arrow">→</span
+            ><b class="font-heading text-2xl font-extrabold">Posters</b
+            ><span class="font-bold">Art prints for your walls</span></a
+          ><a href="https://shop.ari-zone.com" class="cat bg-lav"
+            ><span class="arrow">→</span
+            ><b class="font-heading text-2xl font-extrabold">Shirts</b
+            ><span class="font-bold">Wearable vibes</span></a
+          ><a href="https://shop.ari-zone.com" class="cat bg-mint"
+            ><span class="arrow">→</span
+            ><b class="font-heading text-2xl font-extrabold">Stickers</b
+            ><span class="font-bold">Stick them everywhere</span></a
+          ><a href="https://shop.ari-zone.com" class="cat bg-peach"
+            ><span class="arrow">→</span
+            ><b class="font-heading text-2xl font-extrabold">Comics</b
+            ><span class="font-bold">Juxtapositional art</span></a
+          ><a href="https://shop.ari-zone.com" class="cat cat-lab"
+            ><span class="arrow">→</span
+            ><b class="font-heading text-2xl font-extrabold">The Lab</b
+            ><span class="font-mono text-sm font-bold text-mint"
+              >&gt;_ oddball projects</span
+            ></a
+          >
+        </div>
+      </section>
+      <section id="commissions" class="wrap pb-24">
+        <div class="mb-3 flex items-end justify-between">
+          <h2 class="h2">Commissions</h2>
+          <span
+            class="tag rounded-full border-[3px] border-ink bg-mint px-4 py-2 !text-[15px] shadow-[4px_4px_0_#1e1e2e]"
+            >● OPEN!</span
+          >
+        </div>
+        <p class="mb-8 text-lg font-bold">
+          Pick a style, add what you need. About 2 weeks turnaround, paid by
+          card with a Stripe invoice, prices in USD.
+        </p>
+        <div class="grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
+          <a
+            href="commissions.html#sketch"
+            class="card !gap-1.5 !p-3.5 transition-transform hover:-translate-y-1"
+            ><img
+              src="assets/img/comm-sketch.webp"
+              alt="Sketch commission example"
+              loading="lazy"
+              class="pic h-48 w-full !shadow-none !rounded-[14px]"
+            /><span class="tag mt-1.5">SKETCH</span
+            ><span class="font-heading text-[28px] font-extrabold text-ink"
+              ><span class="font-body text-sm font-bold text-sub">from </span
+              >$25</span
+            ></a
+          ><a
+            href="commissions.html#ink"
+            class="card !gap-1.5 !p-3.5 transition-transform hover:-translate-y-1"
+            ><img
+              src="assets/img/comm-ink.webp"
+              alt="Ink commission example"
+              loading="lazy"
+              class="pic h-48 w-full !shadow-none !rounded-[14px]"
+            /><span class="tag mt-1.5">INK</span
+            ><span class="font-heading text-[28px] font-extrabold text-ink"
+              ><span class="font-body text-sm font-bold text-sub">from </span
+              >$35</span
+            ></a
+          ><a
+            href="commissions.html#mono"
+            class="card !gap-1.5 !p-3.5 transition-transform hover:-translate-y-1"
+            ><img
+              src="assets/img/comm-mono.webp"
+              alt="Mono commission example"
+              loading="lazy"
+              class="pic h-48 w-full !shadow-none !rounded-[14px]"
+            /><span class="tag mt-1.5">MONO</span
+            ><span class="font-heading text-[28px] font-extrabold text-ink"
+              ><span class="font-body text-sm font-bold text-sub">from </span
+              >$40</span
+            ></a
+          ><a
+            href="commissions.html#flat"
+            class="card !gap-1.5 !p-3.5 transition-transform hover:-translate-y-1"
+            ><img
+              src="assets/img/comm-flat.webp"
+              alt="Flat commission example"
+              loading="lazy"
+              class="pic h-48 w-full !shadow-none !rounded-[14px]"
+            /><span class="tag mt-1.5">FLAT</span
+            ><span class="font-heading text-[28px] font-extrabold text-ink"
+              ><span class="font-body text-sm font-bold text-sub">from </span
+              >$50</span
+            ></a
+          ><a
+            href="commissions.html#full"
+            class="card !gap-1.5 !p-3.5 transition-transform hover:-translate-y-1"
+            ><img
+              src="assets/img/comm-full.webp"
+              alt="Full commission example"
+              loading="lazy"
+              class="pic h-48 w-full !shadow-none !rounded-[14px]"
+            /><span class="tag mt-1.5">FULL</span
+            ><span class="font-heading text-[28px] font-extrabold text-ink"
+              ><span class="font-body text-sm font-bold text-sub">from </span
+              >$70</span
+            ></a
+          ><a
+            href="commissions.html#irl"
+            class="card !gap-1.5 !p-3.5 transition-transform hover:-translate-y-1"
+            ><img
+              src="assets/img/comm-irl.webp"
+              alt="IRL commission example"
+              loading="lazy"
+              class="pic h-48 w-full !shadow-none !rounded-[14px]"
+            /><span class="tag mt-1.5">IRL</span
+            ><span class="font-heading text-[28px] font-extrabold text-ink"
+              ><span class="font-body text-sm font-bold text-sub">from </span
+              >$75</span
+            ></a
+          ><a
+            href="commissions.html#sticker"
+            class="card !gap-1.5 !p-3.5 transition-transform hover:-translate-y-1"
+            ><img
+              src="assets/img/comm-sticker.webp"
+              alt="Sticker commission example"
+              loading="lazy"
+              class="pic h-48 w-full !shadow-none !rounded-[14px]"
+            /><span class="tag mt-1.5">STICKER</span
+            ><span class="font-heading text-[28px] font-extrabold text-ink"
+              ><span class="font-body text-sm font-bold text-sub">from </span
+              >$20</span
+            ></a
+          ><a
+            href="commissions.html#car"
+            class="card !gap-1.5 !p-3.5 transition-transform hover:-translate-y-1"
+            ><img
+              src="assets/img/comm-car.webp"
+              alt="Car commission example"
+              loading="lazy"
+              class="pic h-48 w-full !shadow-none !rounded-[14px]"
+            /><span class="tag mt-1.5">CAR · OVERKILL//</span
+            ><span class="font-heading text-[28px] font-extrabold text-ink"
+              ><span class="font-body text-sm font-bold text-sub">from </span
+              >$150</span
+            ></a
+          >
+        </div>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="commissions.html" class="btn">SEE ALL STYLES &amp; PRICES</a
+          ><a
+            href="https://github.com/AriZoneVibes/AriZoneVibes/blob/main/ToS.md"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-alt"
+            >READ THE TERMS OF SERVICE</a
+          >
+        </div>
+      </section>
+      <section id="support" class="stripes border-y-[3px] border-ink py-10">
+        <div
+          class="wrap flex flex-col items-start justify-between gap-6 md:flex-row md:items-center"
+        >
+          <div>
+            <h2 class="h2 !text-3xl md:!text-4xl">Support me</h2>
+            <p class="mt-1.5 max-w-[560px] text-lg font-bold text-ink">
+              Not ready for a commission? You can still help me keep making
+              things, on Ko-fi.
+            </p>
+          </div>
+          <a
+            href="https://ko-fi.com/arizone"
+            target="_blank"
+            rel="noopener"
+            class="btn !bg-coral"
+            >BUY ME AN ARIZONA</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="bg-ink pb-9 pt-16">
+      <div class="wrap flex flex-col justify-between gap-10 md:flex-row">
+        <div class="flex max-w-[340px] flex-col gap-3.5">
+          <img
+            src="assets/img/logo-light.webp"
+            alt="ARIZONE"
+            width="209"
+            height="42"
+            class="h-11 w-auto self-start"
+          />
+          <p class="font-bold leading-normal text-[#a6adc8]">
+            Digital art and cozy vibes by Ari.
+          </p>
+        </div>
+        <div>
+          <b class="mb-1.5 block font-heading text-blush">Explore</b
+          ><a href="https://shop.ari-zone.com" class="fl">Tea Shop</a
+          ><a href="gallery.html" class="fl">Gallery</a
+          ><a href="commissions.html" class="fl">Commissions</a
+          ><a href="comics.html" class="fl">Comics</a
+          ><a href="index.html#support" class="fl">Support me</a>
+        </div>
+        <div>
+          <b class="mb-1.5 block font-heading text-blush">Find me</b
+          ><a
+            href="https://bsky.app/profile/arizonevibes.bsky.social"
+            target="_blank"
+            rel="noopener"
+            class="fl"
+            >Bluesky</a
+          ><a
+            href="https://x.com/AriZoneVibes"
+            target="_blank"
+            rel="noopener"
+            class="fl"
+            >Twitter</a
+          ><a
+            href="https://www.twitch.tv/arizonevibes"
+            target="_blank"
+            rel="noopener"
+            class="fl"
+            >Twitch</a
+          ><a
+            href="https://t.me/AriZoneVibesArt"
+            target="_blank"
+            rel="noopener"
+            class="fl"
+            >Telegram</a
+          ><a
+            href="https://ko-fi.com/arizone"
+            target="_blank"
+            rel="noopener"
+            class="fl"
+            >Ko-fi</a
+          ><a
+            href="https://github.com/AriZoneVibes/"
+            target="_blank"
+            rel="noopener"
+            class="fl"
+            >GitHub</a
+          >
+        </div>
+      </div>
+      <div class="wrap mt-10">
+        <div
+          class="flex justify-between border-t-2 border-dashed border-[#45475a] pt-6 font-bold text-[#a6adc8]"
+        >
+          <span
+            >Made with tea and love
+            <span class="text-rose" aria-hidden="true">♥</span></span
+          ><button id="uwu" class="font-mono text-blush" aria-label="uwu">
             uwu
+          </button>
         </div>
+      </div>
     </footer>
-    <div id="overlay" style="display: none; background: RGBA(0,0,0,0.5) no-repeat center; backgroundSize: contain; width: 100%; height: 100%; position: fixed; zIndex: 10000; top: 0; left: 0; cursor: zoom-out;">
-        <video src="img/gallery/11.mp4" loop autoplay onclick="hidevideo()" style="margin-left: auto; margin-right: auto;"></video>
-    </div>
-    <!-- <script src='https://storage.ko-fi.com/cdn/scripts/overlay-widget.js'></script>
-    <script>
-        kofiWidgetOverlay.draw('arizone', {
-            'type': 'floating-chat',
-            'floating-chat.donateButton.text': 'Support me',
-            'floating-chat.donateButton.background-color': 'rgb(219 39 119)',
-            'floating-chat.donateButton.text-color': '#fff'
-        });
-    </script> -->
-
-    <!-- Scripts -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
-    <!-- Close Banner  -->
-    <script defer>
-        function hideBanner() {
-            var x = document.getElementById("banner");
-            x.style.display = "none";
-        } 
-    </script>
-    <!-- Pats -->
-    <script defer>
-        function owo() {
-            var x = document.getElementById("uwu");
-            var y = x.textContent
-            x.textContent= "//" + y + "//"
-        }
-    </script>
-    <!-- Embiggened -->
-    <script>
-        $('img[data-enlargeable]').addClass('img-enlargeable').click(function () {
-                var src = $(this).attr('src');
-                var modal;
-
-                function removeModal() {
-                    modal.remove();
-                    $('body').off('keyup.modal-close');
-                }
-                modal = $('<div>').css({
-                    background: 'RGBA(0,0,0,.5) url(' + src + ') no-repeat center',
-                    backgroundSize: 'contain',
-                    width: '100%',
-                    height: '100%',
-                    position: 'fixed',
-                    zIndex: '10000',
-                    top: '0',
-                    left: '0',
-                    cursor: 'zoom-out'
-                }).click(function () {
-                    removeModal();
-                }).appendTo('body');
-                //handling ESC
-                $('body').on('keyup.modal-close', function (e) {
-                    if (e.key === 'Escape') {
-                        removeModal();
-                    }
-                });
-            });
-    </script>
-    <script>
-        function showvideo(){
-            console.log("Trying to show");
-            var x = document.getElementById("overlay");
-            x.style.display = "flex";
-        }
-        function hidevideo(){
-            console.log("Trying to hide")
-            var x = document.getElementById("overlay");
-            x.style.display = "none";
-        }
-    </script>
-</body>
-
+  </body>
 </html>
